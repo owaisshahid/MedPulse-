@@ -1,0 +1,5 @@
+{
+  "name": "MedPulse Hospital Management Dashboard",
+  "description": "A comprehensive hospital management dashboard featuring real-time patient tracking, appointment scheduling, staff management, and an AI-powered clinical assistant for data-driven insights.",
+  "requestFramePermissions": []
+}
